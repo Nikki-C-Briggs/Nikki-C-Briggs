@@ -10,7 +10,7 @@
 
 *IT Professional*
 
-[![LINKEDIN](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicole-briggs-72aa0018a) [![GITHUB](https://img.shields.io/badge/GITHUB-%40Nikki-C-Briggs-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nikki-C-Briggs) [![EMAIL](https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nikki.c.briggs@gmail.com)
+[![LINKEDIN](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicole-briggs-72aa0018a) [![EMAIL](https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nikki.c.briggs@gmail.com)
 
 </div>
 
